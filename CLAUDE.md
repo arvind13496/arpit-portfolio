@@ -94,3 +94,10 @@ description, `rel="noopener noreferrer"` on external links.
   Economist piece in T08.
 - §7 lists blockers marked "do not guess — ask": photography shoot, shipped client work,
   sneaker name/colourway verification, owned-vs-wanted list, piece ranking.
+
+## Checks
+
+`bash scripts/check.sh` lints, builds and greps the hard rules for the zine;
+`drop-01` has its own `scripts/check.sh` after `npm run build`. A Stop hook runs both
+before Claude finishes, and the Check workflow runs them on every pull request. If a
+check fails, fix the code, not the check. The `verify` skill covers what grep can't see.
