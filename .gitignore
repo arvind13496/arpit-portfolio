@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 
 dist-site
+
+# Personal Claude Code settings stay on your machine
+.claude/settings.local.json
