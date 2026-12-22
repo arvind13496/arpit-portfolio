@@ -101,3 +101,10 @@ description, `rel="noopener noreferrer"` on external links.
 `drop-01` has its own `scripts/check.sh` after `npm run build`. A Stop hook runs both
 before Claude finishes, and the Check workflow runs them on every pull request. If a
 check fails, fix the code, not the check. The `verify` skill covers what grep can't see.
+
+## Testing and review
+
+- The Stop hook runs the checks once when you finish; don't run them again yourself first. Don't benchmark, compare builds or re-run passing checks unless asked.
+- A copy edit in `src/data/` needs no extra checks beyond the hook: look at the section at 390px and desktop width instead.
+- Do what the ticket asks. If you notice other work worth doing, list it at the end and leave it alone.
+- This site is public. Before each sign-off point, and before calling a visible ticket done, have a fresh subagent critique screenshots at 390px and 1440px against the direction and hard rules above (`.claude/skills/fresh-critique`), fix what it finds and take one more full pass. Two rounds max.
